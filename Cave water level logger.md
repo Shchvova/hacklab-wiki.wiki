@@ -1,8 +1,8 @@
-![Logger_1.JPG]()
+![](Logger_1.JPG)
 The aim of this project is to help scientists to understand the nature of chaotic water level changes in Ozerna cave (Ternopilska oblast, Ukraine). Traditionally scientists were using stationary rullers in different parts of the cave to collect data about water level dynamics, but the readings in some parts of the cave can be made only a couple of times a year due to significant difficulties of getting there. So I decided to make an electronic data-logger. 
 
 ## Description
-![Graph2.jpg]()
+![](Graph2.jpg)
 Main requirements:
 * Water level range 0-10m
 * Accuracy - 1 cm

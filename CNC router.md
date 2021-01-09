@@ -5,4 +5,4 @@ Main specs:
 * Precision: 0.1..0.05mm
 * CNC controller MACH3
 
-![CNC.jpg]()
+![](CNC.jpg)

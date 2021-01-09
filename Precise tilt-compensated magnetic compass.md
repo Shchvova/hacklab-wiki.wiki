@@ -1,7 +1,7 @@
 Making a map of a cave is a hard and tedious work. Obviously you can’t just use GPS. To plot precise map you have to measure distance, azimuth and inclination between two points within sight, draw it on paper and then repeat this operation many times for the next pairs of points. 
 The aim of this project is to make an electronic magnetic compass that is accurate enough and can be connected to android device via bluetooth to plot data in realtime mode.
 
-![Compass.jpg]()
+![](Compass.jpg)
 
 ## Electronics
 Main components:

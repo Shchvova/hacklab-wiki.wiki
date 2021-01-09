@@ -9,6 +9,6 @@ Scoreboard for school sport competitions. Four 7-segment digits
 Finished.
  
 <gallery>
-![Scoreboard.JPG]()
-![Scoreboard_2.JPG]()
+![](Scoreboard.JPG)
+![](Scoreboard_2.JPG)
 </gallery>

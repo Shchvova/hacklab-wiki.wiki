@@ -3,8 +3,8 @@
 
 The goal was to create cheap and dirty camera glidetrack, at most based on materials available in building store:
 
-![Slider 2.jpeg]()
-![Slider 1.jpeg]()
+![](Slider 2.jpeg)
+![](Slider 1.jpeg)
 
 ## Details
 
