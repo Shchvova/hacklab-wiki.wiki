@@ -16,13 +16,10 @@ A syringe driver or syringe pump is a small infusion pump. It has a medical appl
 * FreeRTOS
 * hall sensors for endstops
 
-{|style="margin: 0 auto;"
-| ![](GAQtsLqTDJ4.jpg)
-| ![](RkE6B2Oxh-M.jpg)
-| ![](Enx4YoXUaiQ.jpg)
-| ![](SLjmL4ABVpA.jpg)
-|}
+![](GAQtsLqTDJ4.jpg)
+![](RkE6B2Oxh-M.jpg)
+![](Enx4YoXUaiQ.jpg)
+![](SLjmL4ABVpA.jpg)
 
-{|style="margin: 0 auto;"
-| ![](Syringe_pump_in_lab.jpg)
-|}
+
+![](Syringe_pump_in_lab.jpg)
