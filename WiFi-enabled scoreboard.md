@@ -8,7 +8,6 @@ Scoreboard for school sport competitions. Four 7-segment digits
 ## Curren state of the project
 Finished.
  
-<gallery>
+
 ![](Scoreboard.JPG)
 ![](Scoreboard_2.JPG)
-</gallery>
