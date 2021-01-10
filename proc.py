@@ -15,7 +15,7 @@ hr = re.compile(r"(?P<hl>=+)\s?(.+?)\s*(?P=hl)")
 def processImage(m):
 	g = m.group(1)
 	img = g.split('|')[0].strip()
-	out = '![](' +img+ ')'
+	out = '![](' + urllib.parse.quote(img) + ')'
 	return out
 
 def processLinksInternal(m):
